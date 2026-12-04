@@ -1,3 +1,6 @@
-# Loanword privacy policy
+# Loanword privacy policy and support
 
-Published at https://gustavocerati13.github.io/loanword-privacy/
+- Privacy: https://gustavocerati13.github.io/loanword-privacy/
+- Support: https://gustavocerati13.github.io/loanword-privacy/support.html
+
+Source: `magaza/` in the private journal repo.
